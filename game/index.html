@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwood: Survive the Hollow Night</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #141a12;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap {
+    text-align: center;
+  }
+  canvas {
+    display: block;
+    width: min(960px, 96vw);
+    height: auto;
+    image-rendering: auto;
+    border: 3px solid #3a4a2e;
+    border-radius: 6px;
+    box-shadow: 0 0 48px rgba(0, 0, 0, 0.6);
+    background: #7da95c;
+    cursor: crosshair;
+  }
+  p {
+    color: #b9c4a8;
+    font-size: 13px;
+    margin: 10px 0 0;
+  }
+  p b { color: #f2ead8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <p><b>Emberwood: Survive the Hollow Night</b> — WASD to move, click to gather &amp; strike,
+  1 campfire, 2 palisade, 3 cook, F eat berry, G eat roast, P pause.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
